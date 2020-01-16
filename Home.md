@@ -8,4 +8,5 @@ manual: https://github.com/ponyatov/GameConsole/wiki
 
 #### [[MIT License]]
 
+* [[About]]
 * [[Install SDK]]
