@@ -7,3 +7,5 @@ github: https://github.com/ponyatov/GameConsole
 manual: https://github.com/ponyatov/GameConsole/wiki
 
 #### [[MIT License]]
+
+* [[Install SDK]]
