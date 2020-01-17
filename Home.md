@@ -10,4 +10,5 @@ manual: https://github.com/ponyatov/GameConsole/wiki
 
 * [[About]]
   * [[Supported Hardware]]
+  * [[Application]] build modes
 * [[Install SDK]]
