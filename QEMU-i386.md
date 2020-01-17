@@ -1,7 +1,7 @@
 # QEMU i386
 
 ```
-# make HW=qemu386 CPU=i486 build
+$ make HW=qemu386 CPU=i486 build
 ```
 ```
 hw/qemu386
