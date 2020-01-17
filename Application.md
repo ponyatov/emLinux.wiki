@@ -3,4 +3,4 @@
 ```
 $ make APP=console build
 ```
-* `app/console` default: game console
+* `app/console` default: [[Application Game Console]]
