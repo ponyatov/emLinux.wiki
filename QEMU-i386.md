@@ -8,3 +8,5 @@ hw/qemu386.*
 cpu/i486.*
 arch/i386.*
 ```
+
+[[CPU i486]]
