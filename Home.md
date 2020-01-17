@@ -10,4 +10,5 @@ manual: https://github.com/ponyatov/emLinux/wiki
 * [[About]]
   * [[Supported Hardware]]
   * [[Application]] build modes
+    * [[Game Console|Application Game Console]]
 * [[Install SDK]]
