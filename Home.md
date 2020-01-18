@@ -12,3 +12,4 @@ manual: https://github.com/ponyatov/emLinux/wiki
   * [[Application]] build modes
     * [[Game Console|Application Game Console]]
 * [[Install SDK]]
+* [[Makefile build]]
